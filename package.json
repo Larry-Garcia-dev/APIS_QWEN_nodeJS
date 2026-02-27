@@ -1,0 +1,16 @@
+{
+  "name": "qwen-api",
+  "version": "1.0.0",
+  "description": "API Node para conectar con qwen-plus",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.2"
+  }
+}
